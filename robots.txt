@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.newdawnfreightsolutions.com/sitemap.xml
